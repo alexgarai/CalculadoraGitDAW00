@@ -2,6 +2,11 @@ package calculadora00;
 
 public class Calculadora00 {
 
+	/**
+	Clase Calculadora
+	@author Alex Garai
+	*/
+
 	public int sumar(int a, int b) {
 		return a + b;
 	}
